@@ -257,7 +257,7 @@ API.md
 
 # Author
 
-**Backend Developer #1 — Authentication & Security**
+**Huseyn Gahramanov — Authentication & Security**
 
 ---
 
