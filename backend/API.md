@@ -1,4 +1,4 @@
-# API Documentation — Auth (Backend #1)
+# API Documentation — Auth (Huseyn Gahramanov)
 
 ## POST /api/auth/register
 
